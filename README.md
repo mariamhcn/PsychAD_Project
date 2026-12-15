@@ -245,8 +245,8 @@ This describes the intended analysis layout, including local/generated directori
 Install R, Quarto and the system libraries required by R packages. The repository's [renv.lock](renv.lock) records R 4.6.0 and Bioconductor 3.23, including GitHub revisions for CellChat and NeuronChat. Package versions are also recorded in notebook session outputs.
 
 ```bash
-git clone https://github.com/mariamhcn/UMBIS01_Project.git
-cd UMBIS01_Project
+git clone https://github.com/mariamhcn/PsychAD_Project.git
+cd PsychAD_Project
 ```
 
 Open `PsychAD_Project.Rproj` in RStudio, or start R at the repository root. Restore the existing package environment rather than creating a new lockfile :
