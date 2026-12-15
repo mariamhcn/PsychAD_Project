@@ -212,7 +212,7 @@ replication, donor-level communication analyses and experimental validation are 
 ## 6. Repository organization
 
 ```text
-UMBIS01_Project/
+PsychAD_Project/
 ├── 01_DATA/
 │   ├── raw/                     # Original HBCC data (local, large)
 │   ├── processed/               # Derived inputs, including pseudobulk and Seurat
